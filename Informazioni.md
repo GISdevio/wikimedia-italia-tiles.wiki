@@ -7,7 +7,7 @@
 Localizzazione italiana di [OpenStreetMap Carto](https://github.com/gravitystorm/openstreetmap-carto), lo stile predefinito di OSM. Le etichette stradali, i nomi dei luoghi e altri testi sono visualizzati in italiano quando disponibili (oppure in inglese).
 
 - **URL tile:** `https://tile.osmit.it/tiles/carto/{z}/{x}/{y}.png`
-- **Copertura:** Europa
+- **Copertura:** mondiale
 - **Livelli di zoom:** 0–18
 
 ### Hiking (italiano)
